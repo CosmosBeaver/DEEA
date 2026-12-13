@@ -69,15 +69,26 @@ Când vizualizezi simultan **intrarea (Ch A)** și **ieșirea (Ch B)** unui ampl
 
 ---
 
+## 4. Modul `B/A` (X–Y): Caracteristica de Transfer / Bucla de Histerezis (Lab 05)
+
+Pe panoul de jos al osciloscopului, lângă butonul **`Y/T`** (tensiune în funcție de timp), există butonul **`B/A`**:
+- În modul **`B/A`**, axa orizontală NU mai este timpul, ci **Canalul A (intrarea $u_i$)**, iar axa verticală este **Canalul B (ieșirea $u_o$)**!
+- Astfel osciloscopul desenează direct **caracteristica de transfer $u_o = f(u_i)$** în timp real!
+- În **[[Lab 05a - Comparator Nefixat vs Fixat (CH_I_O si CH_I_F)|Lab 05]]**, apăsând `B/A` vezi imediat **bucla dreptunghiulară de histerezis**:
+  - Lățimea dreptunghiului pe orizontală (între liniile verticale) îți arată direct pragurile **$U_{PL}$** și **$U_{PH}$** (ex. $-2,4\text{ V}$ și $+2,4\text{ V}$)!
+  - Înălțimea dreptunghiului pe verticală îți arată direct nivelurile de ieșire **$U_{OL}$** și **$U_{OH}$** (ex. $-11,1\text{ V}$ și $+11,1\text{ V}$)!
+
+---
+
 ## Cum spui la oral
-> „Osciloscopul se conectează în paralel cu nodurile măsurate, cu bornele `-` la masă. În Lab 03 folosim un singur canal (pe **DC** pentru valoarea de vârf $U_{om}$ și pe **AC** cu scală mică pentru ondulația $U_{o\sim vv}$). În Lab 04 folosim ambele canale — **Canalul A pe intrare** și **Canalul B pe ieșire** — pentru a măsura direct amplificarea ($|A_{UR0}| = U_{om}/U_{im}$) și a vedea relația de fază: în opoziție de fază ($180^\circ$) la inversor sau în fază ($0^\circ$) la neinversor.”
+> „Osciloscopul se conectează în paralel cu nodurile măsurate, cu bornele `-` la masă. În Lab 03 folosim un canal (pe **DC** pentru valoarea de vârf și pe **AC** cu scală mică pentru ondulație). În Lab 04 și Lab 05 folosim ambele canale — **Ch A pe intrare** și **Ch B pe ieșire** — în modul **`Y/T`** pentru a compara formele de undă și fazele, iar în Lab 05 putem comuta și pe modul **`B/A`** pentru a vizualiza direct bucla de histerezis $u_o = f(u_i)$ cu pragurile $U_{PL}$ și $U_{PH}$.”
 
 ---
 
 ## Legături utile
 - Ce mărim măsoară osciloscopul: [[Valori ale Semnalului (Varf, Efectiv, Mediu)]]
 - Celelalte aparate: [[Multimetrul (XMM1)]], [[Generatorul de Functii (XFG1)]]
-- Exemple reale de ecrane: [[Lab 03a - Redresor Fara Filtru (In Gol si In Sarcina)]], [[Lab 03b - Redresor cu Filtru Capacitiv (C1_R2 si C2_R1)]], [[Lab 04a - Amplificatorul Inversor]], [[Lab 04b - Amplificatorul Neinversor]]
+- Exemple reale de ecrane: [[Lab 03a - Redresor Fara Filtru (In Gol si In Sarcina)]], [[Lab 03b - Redresor cu Filtru Capacitiv (C1_R2 si C2_R1)]], [[Lab 04a - Amplificatorul Inversor]], [[Lab 04b - Amplificatorul Neinversor]], [[Lab 05a - Comparator Nefixat vs Fixat (CH_I_O si CH_I_F)]]
 
 ---
 

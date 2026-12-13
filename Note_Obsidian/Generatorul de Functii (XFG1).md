@@ -27,16 +27,17 @@ Generatorul de funcții (`XFG1`) este o **sursă de semnal alternativ reglabilă
 ## 2. Setările esențiale ale generatorului
 
 1. **Forma de undă (*Waveform*)**:
-   - **Sinusoidală** (`~`) — folosită în **Lab 04** (și prima parte din Lab 05).
-   - **Triunghiulară** (`/\`) — folosită în **Lab 05** (pentru comparator).
+   - **Sinusoidală** (`~`) — folosită în **Lab 04** și **Lab 05**.
+   - **Triunghiulară** (`/\`) — folosită în **Lab 05** (pentru a vedea liniar pragurile de comutare ale comparatorului, cu `Duty Cycle = 50%`!).
    - **Dreptunghiulară** — folosită pentru teste de comutație/răspuns tranzitoriu.
 2. **Frecvența (*Frequency*)**:
-   - În Lab 04: **`1 kHz`** (perioada $T = 1\text{ ms}$, deci pe [[Osciloscopul (XSC1)|osciloscop]] cu `Timebase = 200 μs/Div`, o perioadă ocupă exact **5 diviziuni**!).
-   - De ce $1\text{ kHz}$? Pentru că este cu mult în interiorul [[Parametri Reali ai AO (Offset, Saturatie, Banda de Trecere)|benzii de trecere]] a AO `741` ($\sim 316 - 330\text{ kHz}$), deci amplificarea este constantă și fără distorsiuni de frecvență.
+   - **În Lab 04**: **`1 kHz`** ($T = 1\text{ ms}$, `Timebase = 200 μs/Div`) — mult sub banda de trecere a lui `741` ($\sim 320\text{ kHz}$).
+   - **În Lab 05**: **`100 Hz`** ($T = 10\text{ ms}$, `Timebase = 2 ms/Div`) — frecvență joasă, ca pantele fronturilor de comutație (limitate de *Slew Rate*-ul lui `741`, $0,5\text{ V}/\mu\text{s}$) să arate perfect verticale pe ecran!
 3. **Amplitudinea (*Amplitude*)**:
    - În Multisim, câmpul `Amplitude` al `XFG1` setează **valoarea de vârf ($U_{im}$, adică `Vp`)** față de $0\text{ V}$ (între `COM` și `+`).
-   - În Lab 04: **`10 mVp`** (10 mV amplitudine $\Rightarrow 20\text{ mV}$ vârf-la-vârf). Poți testa și cu amplitudini mai mari (de ex. $1\text{ Vp}$), atâta timp cât rămâi sub limita de saturație ($\pm 5\text{ V}$ la inversor, $\pm 3,3\text{ V}$ la neinversor)!
-4. **Offset (`0 V`)** și **Duty Cycle (`50%`)**: se lasă la valorile implicite.
+   - **În Lab 04**: **`10 mVp`** (mică, ca AO să rămână în zona liniară!).
+   - **În Lab 05**: **`5 Vp`** (obligatoriu **mai mare decât pragurile de comutare** $U_{PH} = 2,4\text{ V}$ / $1,9\text{ V}$ ca semnalul să depășească ambele praguri și să forțeze bascularea ieșirii!).
+4. **Offset (`0 V`)** și **Duty Cycle (`50%`)**: la semnalul triunghiular din Lab 05, `Duty Cycle = 50%` asigură pante de urcare și coborâre perfect simetrice!
 
 > [!warning] Atenție în schema ta de Lab 04 (`Schema_Lab04.png`)!
 > În screenshot, `XFG1` este pus lângă circuit cu `COM` legat la masă, dar **`+` este deconectat**, iar la intrare (nodul `9`) e conectată sursa DC `V1 = 12V` (folosită pentru `DC Sweep`).
@@ -52,7 +53,7 @@ Generatorul de funcții (`XFG1`) este o **sursă de semnal alternativ reglabilă
 ## Legături utile
 - Unde vizualizezi semnalul generat: [[Osciloscopul (XSC1)]]
 - Semnal sinusoidal și amplitudine: [[Valori ale Semnalului (Varf, Efectiv, Mediu)]]
-- Conectarea în schema ta: [[Lab 04 - Amplificatoare cu AO (Schema si Rolul Componentelor)]]
+- Conectarea în scheme: [[Lab 04 - Amplificatoare cu AO (Schema si Rolul Componentelor)]], [[Lab 05 - Comparator cu Histerezis Inversor (Schema si Componente)]]
 
 ---
 

@@ -64,14 +64,14 @@ $$u_i = u_o \cdot \frac{R_5}{R_5 + R_4} \quad \Longrightarrow \quad \mathbf{A_{U
 
 ## 4. Rezultate numerice (Simulare vs Teorie din Lab 04)
 
-| Mărime | Simulare (Multisim) | Teorie (Predicție) |
-| :--- | :---: | :---: |
-| Amplificarea în buclă închisă **$A_{UR0}$** | **$+3$** ($U_{om}/U_{im} = 30\text{ mV}/10\text{ mV}$, defazaj $0^\circ$) | $1 + R_4/R_5 = \mathbf{+3}$ |
-| Câștigul în decibeli **$G_{UR0}$** | **$9,54\text{ dB}$** | $20\log 3 = 9,54\text{ dB}$ |
-| Banda de trecere **$f_{sr}$** (AC Analysis) | **$330\text{ kHz}$** *(pantă $-20\text{ dB/dec}$)* | $f_t / A_{UR0} = 1\text{ MHz}/3 = \mathbf{333\text{ kHz}}$ |
-| Niveluri de saturație **$U_{Osat}$** (DC Sweep) | **$\pm 11,12\text{ V}$** *(neschimbate!)* | $\approx \pm 11,5\text{ V}$ |
-| Domeniu liniar maxim la intrare **$U_{im,max}$** | **$\pm 3,29\text{ V}$** (pentru $U_{om,max} = 10\text{ V}$) | $10\text{ V} / 3 = \pm 3,33\text{ V}$ |
-| Tensiune de offset la ieșire **$U_{O,OS}$** (cu `R2 = 6,8 kΩ`) | **$\approx 3,39\text{ mV}$** | $\le 15\text{ mV}$ |
+| Mărime                                                         |                            Simulare (Multisim)                            |                     Teorie (Predicție)                     |
+| :------------------------------------------------------------- | :-----------------------------------------------------------------------: | :--------------------------------------------------------: |
+| Amplificarea în buclă închisă **$A_{UR0}$**                    | **$+3$** ($U_{om}/U_{im} = 30\text{ mV}/10\text{ mV}$, defazaj $0^\circ$) |                $1 + R_4/R_5 = \mathbf{+3}$                 |
+| Câștigul în decibeli **$G_{UR0}$**                             |                           **$9,54\text{ dB}$**                            |                $20\log 3 = 9,54\text{ dB}$                 |
+| Banda de trecere **$f_{sr}$** (AC Analysis)                    |            **$330\text{ kHz}$** *(pantă $-20\text{ dB/dec}$)*             | $f_t / A_{UR0} = 1\text{ MHz}/3 = \mathbf{333\text{ kHz}}$ |
+| Niveluri de saturație **$U_{Osat}$** (DC Sweep)                |                 **$\pm 11,12\text{ V}$** *(neschimbate!)*                 |                $\approx \pm 11,5\text{ V}$                 |
+| Domeniu liniar maxim la intrare **$U_{im,max}$**               |        **$\pm 3,29\text{ V}$** (pentru $U_{om,max} = 10\text{ V}$)        |           $10\text{ V} / 3 = \pm 3,33\text{ V}$            |
+| Tensiune de offset la ieșire **$U_{O,OS}$** (cu `R2 = 6,8 kΩ`) |                       **$\approx 3,39\text{ mV}$**                        |                     $\le 15\text{ mV}$                     |
 
 > [!important] Observă un avantaj ascuns al Neinversorului!
 > - **Rezistența de intrare** a amplificatorului neinversor este **foarte mare** (teoretic infinită, deoarece semnalul intră direct în pinul `+` al AO), pe când la [[Lab 04a - Amplificatorul Inversor|inversor]] rezistența de intrare este limitată la doar $R_5 = 10\text{ k}\Omega$!

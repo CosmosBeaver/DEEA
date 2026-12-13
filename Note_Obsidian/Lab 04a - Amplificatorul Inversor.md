@@ -69,14 +69,14 @@ $$\frac{u_i}{R_5} = -\frac{u_o}{R_4} \quad \Longrightarrow \quad \mathbf{A_{UR0}
 
 ## 4. Rezultate numerice (Simulare vs Teorie din Lab 04)
 
-| Mărime | Simulare (Multisim) | Teorie (Predicție) |
-| :--- | :---: | :---: |
-| Amplificarea în buclă închisă **$A_{UR0}$** | **$-2$** ($U_{om}/U_{im} = 20\text{ mV}/10\text{ mV}$, defazaj $180^\circ$) | $-R_4/R_5 = \mathbf{-2}$ |
-| Câștigul în decibeli **$G_{UR0}$** | **$6,02\text{ dB}$** | $20\log|-2| = 6,02\text{ dB}$ |
-| Banda de trecere **$f_{sr}$** (AC Analysis) | **$316\text{ kHz}$** *(pantă $-20\text{ dB/dec}$)* | $f_t / |A_{UR0}| = 1\text{ MHz}/2 = 500\text{ kHz}$ |
-| Niveluri de saturație **$U_{Osat}$** (DC Sweep) | **$\pm 11,12\text{ V}$** | $\approx \pm 11,5\text{ V}$ (sub $\pm 12\text{ V}$) |
-| Domeniu liniar maxim la intrare **$U_{im,max}$** | **$\pm 5\text{ V}$** (pentru $U_{om,max} = 10\text{ V}$) | $10\text{ V} / 2 = \pm 5\text{ V}$ |
-| Tensiune de offset la ieșire **$U_{O,OS}$** (cu `R1 = 6,8 kΩ`) | **$\approx 3,39\text{ mV}$** *(scăzut de la $4,54\text{ mV}$)* | $\le 15\text{ mV}$ (valoare tipică maximă) |
+| Mărime                                                         |                             Simulare (Multisim)                             |                 Teorie (Predicție)                  |         |                                    |
+| :------------------------------------------------------------- | :-------------------------------------------------------------------------: | :-------------------------------------------------: | ------- | ---------------------------------- |
+| Amplificarea în buclă închisă **$A_{UR0}$**                    | **$-2$** ($U_{om}/U_{im} = 20\text{ mV}/10\text{ mV}$, defazaj $180^\circ$) |              $-R_4/R_5 = \mathbf{-2}$               |         |                                    |
+| Câștigul în decibeli **$G_{UR0}$**                             |                            **$6,02\text{ dB}$**                             |                      $20\log$                       | -2      | = 6,02\text{ dB}$                  |
+| Banda de trecere **$f_{sr}$** (AC Analysis)                    |             **$316\text{ kHz}$** *(pantă $-20\text{ dB/dec}$)*              |                       $f_t /$                       | A_{UR0} | = 1\text{ MHz}/2 = 500\text{ kHz}$ |
+| Niveluri de saturație **$U_{Osat}$** (DC Sweep)                |                          **$\pm 11,12\text{ V}$**                           | $\approx \pm 11,5\text{ V}$ (sub $\pm 12\text{ V}$) |         |                                    |
+| Domeniu liniar maxim la intrare **$U_{im,max}$**               |          **$\pm 5\text{ V}$** (pentru $U_{om,max} = 10\text{ V}$)           |         $10\text{ V} / 2 = \pm 5\text{ V}$          |         |                                    |
+| Tensiune de offset la ieșire **$U_{O,OS}$** (cu `R1 = 6,8 kΩ`) |       **$\approx 3,39\text{ mV}$** *(scăzut de la $4,54\text{ mV}$)*        |     $\le 15\text{ mV}$ (valoare tipică maximă)      |         |                                    |
 
 ---
 

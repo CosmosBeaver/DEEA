@@ -19,7 +19,7 @@ $$u_o = A_{U0} \cdot (v_+ - v_-)$$
 
 ---
 
-## Pinii integratului `741` (exact cum apar în schema ta!)
+## Pinii integratului `741` 
 
 ```text
                       V- (-12V, de la V2)
@@ -36,14 +36,14 @@ $$u_o = A_{U0} \cdot (v_+ - v_-)$$
                V+ (+12V, de la V3)
 ```
 
-| Pin | Simbol | Rol în circuit | Cum e conectat în schema ta (`Schema_Lab04.png`) |
-| :---: | :---: | :--- | :--- |
-| **2** | **`-`** | **Intrarea inversoare** (semnalul aplicat aici iese inversat ca semn) | La nodul `2` (între `R5 = 10 kΩ` și reacția `R4 = 20 kΩ`) |
-| **3** | **`+`** | **Intrarea neinversoare** (semnalul aplicat aici își păstrează semnul) | La nodul `3` (prin `S2` la `R1` sau `R2 = 6,8 kΩ`) |
-| **6** | **OUT** | **Ieșirea** amplificatorului | La nodul `7` (sarcina `R3`, reacția `R4`, `XSC1` Ch B, `XMM1`) |
-| **7** | **`V+`** | **Alimentare pozitivă** ($+V_{CC}$) | La **`+`** de la `V3 = 12V` (**$+12\text{ V}$**) |
-| **4** | **`V-`** | **Alimentare negativă** ($-V_{EE}$) | La **`-`** de la `V2 = 12V` (**$-12\text{ V}$**) |
-| **1, 5** | `BAL` | Reglaj manual de offset (*Offset Null*) | Neconectați |
+|   Pin    |  Simbol  | Rol în circuit                                                         | Cum e conectat în schema ta (`Schema_Lab04.png`)               |
+| :------: | :------: | :--------------------------------------------------------------------- | :------------------------------------------------------------- |
+|  **2**   | **`-`**  | **Intrarea inversoare** (semnalul aplicat aici iese inversat ca semn)  | La nodul `2` (între `R5 = 10 kΩ` și reacția `R4 = 20 kΩ`)      |
+|  **3**   | **`+`**  | **Intrarea neinversoare** (semnalul aplicat aici își păstrează semnul) | La nodul `3` (prin `S2` la `R1` sau `R2 = 6,8 kΩ`)             |
+|  **6**   | **OUT**  | **Ieșirea** amplificatorului                                           | La nodul `7` (sarcina `R3`, reacția `R4`, `XSC1` Ch B, `XMM1`) |
+|  **7**   | **`V+`** | **Alimentare pozitivă** ($+V_{CC}$)                                    | La **`+`** de la `V3 = 12V` (**$+12\text{ V}$**)               |
+|  **4**   | **`V-`** | **Alimentare negativă** ($-V_{EE}$)                                    | La **`-`** de la `V2 = 12V` (**$-12\text{ V}$**)               |
+| **1, 5** |  `BAL`   | Reglaj manual de offset (*Offset Null*)                                | Neconectați                                                    |
 
 > [!warning] Atenție la orientarea pinilor `4` și `7` în screenshot-ul tău!
 > În simbolul din Multisim din schema ta, intrarea `-` (pin `2`) este **sus**, iar `+` (pin `3`) este **jos** — prin urmare **`V-` (pin `4`) este SUS** și **`V+` (pin `7`) este JOS**! Verifică mereu polaritatea bateriilor: la pin `4` merge borna scurtă (`-`) a lui `V2` ($-12\text{ V}$), iar la pin `7` merge borna lungă (`+`) a lui `V3` ($+12\text{ V}$)!

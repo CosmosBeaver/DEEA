@@ -12,7 +12,7 @@ tags:
 În **buclă deschisă** (fără legătură între ieșire și intrare), [[Amplificatorul Operational (AO 741)|AO 741]] are un câștig enorm ($A_{U0} \approx 100.000$). Chiar și o intrare minusculă de $0,2\text{ mV}$ ar cere $0,2\text{ mV} \times 100.000 = 20\text{ V}$, deci AO ar sări imediat în **saturație** ($\pm 11,1\text{ V}$)! În plus, $A_{U0}$ variază cu temperatura și de la un cip la altul.
 
 ## Soluția: Reacția Negativă (*Negative Feedback* — Buclă închisă)
-Conectăm un rezistor (**`R4 = 20 kΩ`** în schema ta!) între **ieșirea AO (pin `6`)** și **intrarea inversoare (`-`, pin `2`)**.
+Conectăm un rezistor (**`R4 = 20 kΩ`** ) între **ieșirea AO (pin `6`)** și **intrarea inversoare (`-`, pin `2`)**.
 
 **Intuiție (termostatul de cameră)**:
 - Când ieșirea tinde să crească prea mult, `R4` trimite o fracțiune din ieșire înapoi la intrarea **`-`** (care *scade* ieșirea), frânând automat creșterea!
